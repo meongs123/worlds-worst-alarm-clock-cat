@@ -4,6 +4,9 @@
 Writes the baked entry image (1024x1024 PNG, <= 1 MiB) to /output/entry.png.
 Falls back to ./output/entry.png when /output is not writable (local runs).
 No dependencies beyond the Python standard library.
+
+Semi-realistic revision: a real orange cat, belly-up in earmuffs and a
+sleep mask, sleeping through a trumpet-blasting alarm clock at dawn.
 """
 
 import os
